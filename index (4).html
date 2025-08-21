@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make Money Fast – Ideas That Work</title>
+  <!-- Google Fonts for modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Reset & global variables */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    :root {
+      --primary-color: #ff7e5f;
+      --secondary-color: #feb47b;
+      --accent-color: #ff9a76;
+      --dark-text: #222;
+      --light-text: #fafafa;
+      --card-bg: #ffffff;
+      --card-shadow: rgba(0,0,0,0.08);
+    }
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--dark-text);
+      background: #f5f6fa;
+    }
+    /* Hero section */
+    header {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 70vh;
+      color: var(--light-text);
+      background-image: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.6)), url('c682f571-c48e-41d8-a909-4ef44e45a12d.png');
+      background-size: cover;
+      background-position: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.4;
+    }
+    /* Content container */
+    main {
+      max-width: 1100px;
+      margin: -60px auto 0 auto;
+      padding: 0 20px 40px;
+    }
+    .card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: 0 8px 20px var(--card-shadow);
+      padding: 40px;
+      margin-bottom: 40px;
+    }
+    .card h2 {
+      font-size: 2rem;
+      color: var(--primary-color);
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    .card ul {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+    .card ul li {
+      position: relative;
+      padding-left: 28px;
+      margin-bottom: 12px;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+    .card ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 5px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    }
+    .highlight {
+      font-weight: 600;
+      color: var(--primary-color);
+    }
+    .cta {
+      text-align: center;
+      margin-top: 30px;
+    }
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+      color: var(--light-text);
+      padding: 15px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 500;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      .card {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Make Money Fast</h1>
+    <p>Discover practical, ethical ways to generate extra income quickly.  No gimmicks, no get‑rich‑quick schemes – just real strategies that work.</p>
+  </header>
+  <main>
+    <div class="card">
+      <h2>What You'll Learn</h2>
+      <ul>
+        <li>Service‑based hustles like pet‑sitting, house cleaning, yard care and handyman work.</li>
+        <li>How to turn clutter into cash by selling or flipping unwanted items.</li>
+        <li>Knowledge‑based gigs such as tutoring and market research.</li>
+        <li>Creative ventures including making and selling crafts or offering voice‑over work.</li>
+        <li>Tips on marketing yourself, reinvesting profits and staying compliant with local laws.</li>
+      </ul>
+      <p>This book compiles research‑backed ideas from reputable sources to help you find the side hustle that fits your skills and resources. Whether you have 20 dollars or a few hours, there’s a strategy here for you.</p>
+    </div>
+    <div class="card">
+      <h2>Bonus Guides Included</h2>
+      <ul>
+        <li><span class="highlight">7 No‑Cost Start‑Up Businesses</span> – A quick guide to businesses you can launch with little to no money.</li>
+        <li><span class="highlight">How to Use AI as a Money‑Making Tool</span> – Practical ways to leverage AI responsibly for profit.</li>
+        <li><span class="highlight">15 Best Money‑Making Businesses from Home</span> – Ideas to build income without leaving your house.</li>
+        <li><span class="highlight">Investing Basics: 25 Principles for New Investors</span> – Foundational tips for building a long‑term investment strategy.</li>
+      </ul>
+      <div class="cta">
+        <!-- Payment buttons will be rendered here by the PayPal JavaScript SDK -->
+        <div id="paypal-button-container"></div>
+      </div>
+    </div>
+    </div>
+    <!-- Call to action displayed below the cards -->
+    <div class="cta" style="margin-bottom:40px;">
+      <!-- Fallback purchase link for environments where PayPal cannot render -->
+      <a href="#paypal-button-container" class="cta-button">Buy the eBook & Bonus Bundle – $24.99</a>
+    </div>
+  </main>
+  <footer>
+    <p>© 2025 Money Fast Guides.  All rights reserved.  This website is for informational purposes only and does not guarantee earnings.</p>
+  </footer>
+</body>
+<!-- Load the PayPal JavaScript SDK. Replace YOUR_CLIENT_ID with your PayPal client ID. -->
+<script src="https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID&enable-funding=venmo,card,paypal&currency=USD"></script>
+<script>
+  // Render the PayPal Buttons into #paypal-button-container
+  paypal.Buttons({
+    style: {
+      layout: 'vertical',
+      color: 'gold',
+      shape: 'rect',
+      label: 'pay'
+    },
+    createOrder: function(data, actions) {
+      return actions.order.create({
+        purchase_units: [{
+          description: 'Make Money Fast eBook Bundle',
+          amount: { value: '24.99' }
+        }]
+      });
+    },
+    onApprove: function(data, actions) {
+      // This function is called when the payment has been authorized.
+      // You can show a thank-you message or redirect the buyer to a download page.
+      alert('Thank you for your purchase!');
+    },
+    onError: function(err) {
+      console.error(err);
+    }
+  }).render('#paypal-button-container');
+</script>
+</html>
